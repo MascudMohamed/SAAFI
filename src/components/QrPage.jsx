@@ -86,10 +86,10 @@ export default function QrPage() {
       {siteUrl ? (
         <article className="table-card" aria-label="Printable table card">
           <div className="table-card-frame">
-            <img src="/images/saafi-logo-wordmark.png" alt="SAAFI Coffee • Kitchen" />
+            <img src="/images/saafi-delights-logo.webp" alt="Saafi Delights Coffee • Kitchen" />
             <h2>SCAN TO EXPLORE OUR MENU</h2>
             <div className="table-card-code">
-              <QRCodeSVG ref={svgRef} value={siteUrl} size={1024} {...QR_STYLE} title="QR code for the SAAFI menu" />
+              <QRCodeSVG ref={svgRef} value={siteUrl} size={1024} {...QR_STYLE} title="QR code for the Saafi Delights menu" />
             </div>
             <p>Point your camera at the QR code to discover our menu.</p>
             <p className="table-card-url">{siteUrl.replace(/^https:\/\//, "").replace(/\/$/, "")}</p>

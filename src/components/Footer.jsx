@@ -1,13 +1,12 @@
-import { Clock, Facebook, Instagram, Mail, MapPin, Music2, Phone } from "lucide-react";
+import { Facebook, Instagram, Mail, MapPin, Music2, Phone } from "lucide-react";
 import { restaurant } from "../config/site.js";
 
-const { address, phone, email, hours, social } = restaurant;
+const { address, phone, email, social } = restaurant;
 
 const CONTACT = [
   { icon: MapPin, value: address, placeholder: "Address coming soon" },
   { icon: Phone, value: phone, placeholder: "Phone number coming soon", href: phone && `tel:${phone.replace(/\s/g, "")}` },
   { icon: Mail, value: email, placeholder: "Email coming soon", href: email && `mailto:${email}` },
-  { icon: Clock, value: hours, placeholder: "Opening hours coming soon" },
 ];
 
 const SOCIAL = [
@@ -21,7 +20,7 @@ export default function Footer() {
     <footer id="visit" className="footer">
       <div className="container footer-grid">
         <div className="footer-brand">
-          <img src="/images/saafi-logo-small.webp" alt="SAAFI Coffee • Kitchen logo" loading="lazy" width="400" height="399" />
+          <img src="/images/saafi-delights-logo-small.webp" alt="Saafi Delights Coffee • Kitchen logo" loading="lazy" width="640" height="425" />
           <div>
             <p className="footer-name">{restaurant.name}</p>
             <p>{restaurant.tagline}</p>

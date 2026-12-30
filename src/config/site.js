@@ -1,12 +1,11 @@
 // Restaurant details shown in the footer. Replace each null with the real
 // value and it appears on the site; until then a clear placeholder is shown.
 export const restaurant = {
-  name: "SAAFI Coffee • Kitchen",
+  name: "Saafi Delights Coffee • Kitchen",
   tagline: "Comforting favourites, fresh flavours and a warm welcome.",
-  address: null, // e.g. "Street, Area, City"
-  phone: null, // e.g. "+254 ..."
+  address: "Valley Arcade Mall, 1st Floor",
+  phone: "0188110742",
   email: null,
-  hours: null,
   social: { instagram: null, facebook: null, tiktok: null }, // full https:// links
 };
 

@@ -30,7 +30,7 @@ export default function Navbar() {
     <header className={`navbar ${scrolled ? "is-scrolled" : ""}`}>
       <div className="container navbar-inner">
         <a href="#home" className="navbar-logo" onClick={() => setOpen(false)}>
-          <img src="/images/saafi-logo-wordmark.png" alt="SAAFI Coffee • Kitchen, home" width="600" height="180" />
+          <img src="/images/saafi-delights-emblem.webp" alt="Saafi Delights Coffee • Kitchen, home" width="326" height="258" />
         </a>
         <nav id="site-nav" className={`navbar-links ${open ? "is-open" : ""}`} aria-label="Main">
           {LINKS.map((link) => (

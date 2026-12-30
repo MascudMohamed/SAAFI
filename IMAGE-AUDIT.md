@@ -2,11 +2,11 @@
 
 Every photo was opened and compared with the dish name by eye, at card size or larger.
 "Match" means the photo shows that dish. "Close" means it shows a very similar dish and the note says how it differs.
-These are stock photos, not photos of SAAFI's own plates.
+These are stock photos, not photos of Saafi Delights' own plates.
 
 | # | Dish | File in public/images/menu/ | Status | Note | Source |
 |---|---|---|---|---|---|
-| 1 | English Breakfast | breakfast/english-breakfast.jpg | Close | Correct dish, but bacon is visible. Replace if SAAFI does not serve pork. | [Ajeet Panesar](https://unsplash.com/photos/a-plate-of-food-cLb_g98aOG8), Unsplash License |
+| 1 | English Breakfast | breakfast/english-breakfast.jpg | Close | Correct dish, but bacon is visible. Replace if the restaurant does not serve pork. | [Ajeet Panesar](https://unsplash.com/photos/a-plate-of-food-cLb_g98aOG8), Unsplash License |
 | 2 | Spanish Omlette | breakfast/spanish-omlette.jpg | Match |  | [blackieshoot](https://unsplash.com/photos/a-close-up-of-a-piece-of-food-on-a-plate-z4CQtd07u5k), Unsplash License |
 | 3 | Egg white Omlette | breakfast/egg-white-omlette.jpg | Close | A pale folded omelette. The source does not say it is egg white only. | [Anirudh](https://unsplash.com/photos/a-plate-of-food-g1iioD2WR5s), Unsplash License |
 | 4 | 3 Samosa (pair) | breakfast/samosa.jpg | Match |  | [kabir cheema](https://unsplash.com/photos/brown-bread-on-brown-wooden-chopping-board-69aG6It7Xdw), Unsplash License |

@@ -1,4 +1,4 @@
-/* SAAFI Coffee • Kitchen. Mobile first; wider layouts are added with min-width. */
+/* Saafi Delights Coffee • Kitchen. Mobile first; wider layouts are added with min-width. */
 :root {
   --ivory: #f8f5ef;
   --cream: #f1ebdd;
@@ -11,7 +11,7 @@
   --serif: "Playfair Display Variable", "Playfair Display", serif;
   --sans: "DM Sans Variable", "DM Sans", sans-serif;
   --radius: 14px;
-  --nav-height: 68px;
+  --nav-height: 76px;
   --cat-height: 60px;
 }
 
@@ -52,7 +52,7 @@ button { cursor: pointer; }
 .navbar { position: sticky; top: 0; z-index: 30; background: var(--ivory); transition: box-shadow 0.25s; }
 .navbar.is-scrolled { box-shadow: 0 1px 0 var(--beige); }
 .navbar-inner { display: flex; align-items: center; justify-content: space-between; height: var(--nav-height); }
-.navbar-logo img { width: auto; height: 46px; }
+.navbar-logo img { width: auto; height: 66px; }
 .navbar-actions { display: flex; gap: 0.25rem; margin-right: -0.6rem; }
 .navbar-links { position: absolute; inset: 100% 0 auto; display: none; padding: 0.5rem 1.25rem 1.5rem; background: var(--ivory); box-shadow: 0 18px 30px rgb(48 32 22 / 0.12); }
 .navbar-links.is-open { display: grid; }
@@ -148,7 +148,7 @@ button { cursor: pointer; }
 /* ---------- Footer ---------- */
 .footer { padding-top: 3.5rem; background: var(--cream); border-top: 1px solid var(--beige); scroll-margin-top: var(--nav-height); }
 .footer-grid { display: grid; gap: 2.5rem; }
-.footer-brand img { width: 170px; border-radius: 8px; }
+.footer-brand img { width: 230px; border-radius: 12px; }
 .footer-brand p { max-width: 30ch; margin-top: 0.35rem; }
 .footer-brand .footer-name { margin-top: 1.1rem; font: 600 1.15rem var(--serif); color: var(--espresso); }
 .footer h2 { margin-bottom: 0.6rem; font-size: 1.25rem; letter-spacing: 0; }
@@ -180,9 +180,9 @@ button { cursor: pointer; }
 /* A5 is 148 x 210 mm. Sizes inside the card use container units, so the
    on-screen preview and the printed card are identical. */
 .table-card { container-type: inline-size; width: min(100%, 440px); aspect-ratio: 148 / 210; margin-inline: auto; padding: 3.5%; background: #faf0da; box-shadow: 0 14px 40px rgb(48 32 22 / 0.18); print-color-adjust: exact; -webkit-print-color-adjust: exact; }
-.table-card-frame { display: flex; flex-direction: column; align-items: center; justify-content: space-between; height: 100%; padding: 6.5cqw 5cqw 5cqw; border: 0.5cqw solid var(--espresso); outline: 0.3cqw solid var(--gold); outline-offset: -1.7cqw; text-align: center; color: var(--chocolate); }
-.table-card img { width: 66cqw; }
-.table-card h2 { font-size: 6.6cqw; line-height: 1.2; letter-spacing: 0.02em; }
+.table-card-frame { display: flex; flex-direction: column; align-items: center; justify-content: space-between; height: 100%; padding: 5cqw 4cqw 4.5cqw; border: 0.5cqw solid var(--espresso); outline: 0.3cqw solid var(--gold); outline-offset: -1.7cqw; text-align: center; color: var(--chocolate); }
+.table-card img { width: 53cqw; border-radius: 3cqw; }
+.table-card h2 { font-size: 5cqw; white-space: nowrap; line-height: 1.2; letter-spacing: 0.02em; }
 .table-card-code { width: 60cqw; padding: 1cqw; border: 0.4cqw solid var(--gold); border-radius: 3cqw; background: var(--white); }
 .table-card-code svg { display: block; width: 100%; height: auto; }
 .table-card p { max-width: 62cqw; font-size: 4cqw; line-height: 1.4; }
@@ -222,8 +222,8 @@ button { cursor: pointer; }
   .qr-page { grid-template-columns: 1fr 1fr; align-items: start; }
 }
 @media (min-width: 900px) {
-  :root { --nav-height: 84px; }
-  .navbar-logo img { height: 56px; }
+  :root { --nav-height: 98px; }
+  .navbar-logo img { height: 86px; }
   .navbar-toggle { display: none; }
   .navbar-links { position: static; display: flex; gap: 2.4rem; margin-left: auto; margin-right: 1.5rem; padding: 0; box-shadow: none; }
   .navbar-links a { padding: 0.6rem 0; border: 0; font: 500 1rem/1.4 var(--sans); background: linear-gradient(var(--gold), var(--gold)) 0 100% / 0 2px no-repeat; transition: background-size 0.3s; }

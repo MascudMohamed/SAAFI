@@ -1,4 +1,4 @@
-# SAAFI Coffee • Kitchen: digital QR menu
+# Saafi Delights Coffee • Kitchen: digital QR menu
 
 A static React website that guests open by scanning a QR code at the table.
 There is no backend, database, ordering or payment.
@@ -108,5 +108,5 @@ Descriptions are neutral wording written for this site. The printed menu has non
 
 Each of the 79 dishes has its own stock photo, stored locally. `IMAGE-AUDIT.md` lists every
 file, its source and how closely it matches. Credits are at `/photo-credits.html` and must stay
-online, because some Creative Commons licences require them. SAAFI's own food photos would be
+online, because some Creative Commons licences require them. Saafi Delights' own food photos would be
 the best replacement over time.
