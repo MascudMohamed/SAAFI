@@ -3,7 +3,7 @@ import { ArrowLeft, Download, Printer } from "lucide-react";
 import { QRCodeCanvas, QRCodeSVG } from "qrcode.react";
 import { getSiteUrl, saveSiteUrl, toPublicUrl } from "../config/site.js";
 
-const QR_STYLE = { level: "Q", marginSize: 4, fgColor: "#302016", bgColor: "#FFFFFF" };
+const QR_STYLE = { level: "Q", marginSize: 4, fgColor: "#0B2E1E", bgColor: "#FFFFFF" };
 
 function download(href, filename) {
   const link = document.createElement("a");

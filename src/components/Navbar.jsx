@@ -29,8 +29,9 @@ export default function Navbar() {
   return (
     <header className={`navbar ${scrolled ? "is-scrolled" : ""}`}>
       <div className="container navbar-inner">
-        <a href="#home" className="navbar-logo" onClick={() => setOpen(false)}>
-          <img src="/images/saafi-delights-emblem.webp" alt="Saafi Delights Coffee • Kitchen, home" width="326" height="258" />
+        <a href="#home" className="navbar-logo" aria-label="Saafi Delights Coffee • Kitchen, home" onClick={() => setOpen(false)}>
+          <img src="/images/saafi-delights-emblem.webp" alt="" width="326" height="258" />
+          <span>Saafi</span>
         </a>
         <nav id="site-nav" className={`navbar-links ${open ? "is-open" : ""}`} aria-label="Main">
           {LINKS.map((link) => (
